@@ -1,1 +1,10 @@
-{}
+{
+	"apply": "Apply",
+	"applyNewFilter": "Apply new filter",
+	"confirmTitle": "Do you want to apply new filter",
+	"filterTitle": "Filter",
+	"openForm": "Open Filters",
+	"loading": "Loading...",
+	"clearAllParameters": "Clear all parameters",
+	"useOldFilter": "Use old filter"
+}
